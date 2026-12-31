@@ -1,0 +1,22 @@
+# Private keys and certificates
+*.key
+private.key
+
+# Password and secret files
+.env
+.env.*
+secrets.txt
+
+# Temporary files
+*.tmp
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual machine files
+*.vdi
+*.vmdk
+*.vbox
+*.vbox-prev
